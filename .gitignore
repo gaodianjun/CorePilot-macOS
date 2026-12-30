@@ -1,0 +1,34 @@
+# Swift / SwiftPM
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# 构建产物与可安装二进制（ad-hoc 签名，不随仓库分发）
+dist/
+*.app/
+*.dmg
+*.pkg
+*.zip
+
+# 运行时数据：包含本机应用规则、PID、优先级等，不属于源码
+rules.json
+client.requirement
+**/Application Support/芯控/
+
+# 凭证与密钥（防止误提交）
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*credentials*
+*secret*
+.env
+.env.*
+
+# macOS / 编辑器
+.DS_Store
+*.swp
+.idea/
